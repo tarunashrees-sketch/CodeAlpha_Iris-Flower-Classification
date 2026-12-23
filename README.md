@@ -1,32 +1,32 @@
 # CodeAlpha_Iris-Flower-Classification
-## 📌 Project Overview
-This project focuses on classifying Iris flowers into three different species using Machine Learning techniques. The classification is based on flower measurements such as sepal length, sepal width, petal length, and petal width.
 
-## 🎯 Objective
-To develop a Machine Learning model that accurately predicts the species of an Iris flower based on its features.
+Overview
+This project applies machine learning algorithms to classify iris flowers into three species:
 
-## 🌼 Iris Flower Species
-- Iris Setosa
-- Iris Versicolor
-- Iris Virginica
+Setosa
+Versicolor
+Virginica
+Based on flower measurements such as sepal length, sepal width, petal length, and petal width.
 
-## 🛠️ Technologies Used
-- Python
-- Pandas
-- NumPy
-- Scikit-learn
-- Matplotlib
+Objective
+To build and compare classification models and evaluate their performance using standard metrics.
 
-## 📊 Dataset
-The Iris dataset contains 150 flower samples belonging to three different species, with four features used for classification.
-
-## 🚀 Project Workflow
-1. Data Collection
-2. Data Preprocessing
-3. Exploratory Data Analysis
-4. Model Training
-5. Model Evaluation
-6. Flower Species Prediction
-
-## ✅ Conclusion
-This project demonstrates how Machine Learning can be used to classify Iris flowers based on their physical characteristics. It provides a basic understanding of data preprocessing, classification algorithms, and model evaluation.
+Models Used
+Logistic Regression
+Decision Tree Classifier
+Random Forest Classifier
+Workflow
+Loaded built-in Iris dataset from Scikit-learn
+Preprocessed and structured the data
+Split dataset into training and testing sets
+Scaled features using StandardScaler
+Trained multiple classification models
+Evaluated using:
+Accuracy Score
+Classification Report
+Confusion Matrix
+Compared model performance
+Results
+Logistic Regression - 1.00
+Random Forest - 0.97
+Decision Tree - 0.93
